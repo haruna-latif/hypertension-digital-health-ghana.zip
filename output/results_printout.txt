@@ -1,0 +1,249 @@
+Rows in file: 384 | consented: 380 | declined: 4 
+Consented rows: 380 | exact duplicate rows removed: 4 
+[1] "2025/06/26 11:17:10 PM GMT+1" "2025/06/26 11:17:44 PM GMT+1"
+[3] "2025/06/26 11:18:40 PM GMT+1" "2025/06/26 11:19:05 PM GMT+1"
+[5] "2025/07/03 12:17:00 PM GMT+1" "2025/07/03 12:18:02 PM GMT+1"
+Consented, non-duplicate responses: 376 
+Main analysis sample (earlier responses) n = 194 | last-week responses set aside: 182 
+Collection: 2025-06-26 to 2025-07-24 
+[1] "18-30 years" "31-40 years" "41-50 years" "51+ years"  
+[1] "Bachelor`s Degree"                  "Diploma / Professional Certificate"
+[3] "Master`s / Postgraduate"           
+[1] "1-5 years"           "6-10  years"         "16-20  years"       
+[4] "11-15  years"        "21 years  and Above"
+                                                Group
+Male                                           Gender
+Female                                         Gender
+18-30 years                                 Age group
+31-40 years                                 Age group
+41-50 years                                 Age group
+51+ years                                   Age group
+Bachelor`s Degree                           Education
+Diploma / Professional Certificate          Education
+Master`s / Postgraduate                     Education
+Doctor                             Professional title
+Nurse/ Midwife                     Professional title
+Physician Assistant                Professional title
+1-5 years                                  Experience
+11-15  years                               Experience
+16-20  years                               Experience
+21 years  and Above                        Experience
+6-10  years                                Experience
+Rural                                        Location
+Urban                                        Location
+                                                       Characteristic   N  Pct
+Male                                                             Male  81 41.8
+Female                                                         Female 113 58.2
+18-30 years                                               18-30 years  71 36.6
+31-40 years                                               31-40 years 105 54.1
+41-50 years                                               41-50 years  16  8.2
+51+ years                                                   51+ years   2  1.0
+Bachelor`s Degree                                   Bachelor`s Degree 116 59.8
+Diploma / Professional Certificate Diploma / Professional Certificate  53 27.3
+Master`s / Postgraduate                       Master`s / Postgraduate  25 12.9
+Doctor                                                         Doctor  19  9.8
+Nurse/ Midwife                                         Nurse/ Midwife 107 55.2
+Physician Assistant                               Physician Assistant  68 35.1
+1-5 years                                                   1-5 years 107 55.2
+11-15  years                                             11-15  years  33 17.0
+16-20  years                                             16-20  years   8  4.1
+21 years  and Above                               21 years  and Above   3  1.5
+6-10  years                                               6-10  years  43 22.2
+Rural                                                           Rural  71 36.6
+Urban                                                           Urban 123 63.4
+         Variable Yes Yes_pct  No No_pct
+1       Awareness 161    83.0  33   17.0
+2 Formal training  86    44.3 108   55.7
+3     Current use  91    46.9 103   53.1
+       SD  D   A SA
+util   10 42 105 37
+encour 10 40 102 42
+value   1  4 105 84
+       mean   sd
+util   2.87 0.77
+encour 2.91 0.79
+value  3.40 0.56
+agree util 142 73.2 | disagree 52 26.8 
+agree enc 144 74.2 | disagree 50 25.8 
+agree value 189 97.4 | disagree 5 2.6 
+Pearson r=0.700 p=6.1e-30 | Spearman rho=0.687 p=2e-28, bootstrap 95% CI 0.596 to 0.766
+   
+     1  2  3  4
+  1  6  2  2  0
+  2  4 23 15  0
+  3  0 14 76 15
+  4  0  1  9 27
+                   Barrier   N  Pct         Rural          Urban chi2 df      p
+1         Lack of training 115 59.3 42/71 (59.2%) 73/123 (59.3%) 0.00  1 1.0000
+2    Cost of digital tools 123 63.4 44/71 (62.0%) 79/123 (64.2%) 0.03  1 0.8730
+3     Poor internet access 106 54.6 45/71 (63.4%) 61/123 (49.6%) 2.92  1 0.0876
+4 Lack of facility support  93 47.9 34/71 (47.9%) 59/123 (48.0%) 0.00  1 1.0000
+5    Data privacy concerns  39 20.1 12/71 (16.9%) 27/123 (22.0%) 0.43  1 0.5100
+6 Resistance from patients  31 16.0 10/71 (14.1%) 21/123 (17.1%) 0.12  1 0.7310
+  min_expected
+1         28.9
+2         26.0
+3         32.2
+4         34.0
+5         14.3
+6         11.3
+                                      Strategy   N  Pct
+1                    Regular training programs 161 83.0
+2                   Patient education programs 144 74.2
+3            Development of user-friendly apps 129 66.5
+4 Increased funding for digital infrastructure 125 64.4
+5        Policies encouraging digital adoption 112 57.7
+any digital tool owned (not None): 115 
+diagnosed hypertension: 14 7.2 
+util agree but not current use: 58  | current use but util disagree: 7 
+age<40: 176 90.7 
+bachelor or higher: 141 72.7 
+rural: 71 36.6 
+aware & trained: 83 | trained & use: 57 
+       Using
+Trained No Yes
+    No  74  34
+    Yes 29  57
+
+	Pearson's Chi-squared test with Yates' continuity correction
+
+data:  tu
+X-squared = 21.902, df = 1, p-value = 2.87e-06
+
+       Using
+Trained   No  Yes
+    No  57.3 50.7
+    Yes 45.7 40.3
+Trained: 57/86 use (66.3%); not trained: 34/108 use (31.5%); chi2=21.90, p=2.87e-06
+Phi (from the uncorrected chi-square) = 0.35
+Likert descriptives computed for the three Likert items only
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+done
+                                                                       Theme
+1 Educating and creating awareness among patients, colleagues and the public
+2                                                      Training and learning
+3                         Personal use of digital tools by the health worker
+4                       Encouraging and advising others to use digital tools
+5                                             Advocacy, policy and resources
+    N  Pct
+1 113 58.2
+2  44 22.7
+3   7  3.6
+4  23 11.9
+5  30 15.5
+Answers carrying at least one theme: 181 of 194 (93.3%)
+Answers with no codable content: 13 
+ [1] "nurse"                                                                                                    
+ [2] "participation"                                                                                            
+ [3] "support"                                                                                                  
+ [4] "wil mak"                                                                                                  
+ [5] "yes"                                                                                                      
+ [6] "this is very good"                                                                                        
+ [7] "w"                                                                                                        
+ [8] "1"                                                                                                        
+ [9] "by ensuring that patient adhere to information given to them,take their drugs on time and eat a good diet"
+[10] "by making good use of these gaps"                                                                         
+[11] "none"                                                                                                     
+[12] "yes"                                                                                                      
+[13] "avoid thinking"                                                                                           
+Spearman bootstrap CI (4 dp): 0.5961 to 0.7658; rho 0.6869
+Own at least one digital tool: 115 (59.3%)
+  owns Blood Pressure Monitoring Apps     91 (46.9%)
+  owns Wearable Blood Pressure monitors   31 (16.0%)
+  owns Mobile Health                      27 (13.9%)
+  owns SMS Reminder                       6 (3.1%)
+  owns Teleconsultation                   6 (3.1%)
+Personalizes care in at least one way: 152 (78.4%); none of the above: 42 (21.6%)
+  how: Blood Pressure Monitoring Apps     87 (44.8%)
+  how: Monitoring Medication Adherence    70 (36.1%)
+  how: Offering Lifestyle Advice          66 (34.0%)
+  how: Scheduling Virtual Consultations   24 (12.4%)
+Self-reported hypertension diagnosis: 14 (7.2%)
+
+== Period of response ==
+Late
+FALSE  TRUE 
+  194   182 
+     group                          n     aware         train       
+[1,] "Earlier responses"            "194" "161 (83.0%)" "86 (44.3%)"
+[2,] "Last week of data collection" "182" "63 (34.6%)"  "0 (0.0%)"  
+[3,] "All"                          "376" "224 (59.6%)" "86 (22.9%)"
+     use          sd_both       doctors       rural         value_agree  
+[1,] "91 (46.9%)" "6 (3.1%)"    "19 (9.8%)"   "71 (36.6%)"  "189 (97.4%)"
+[2,] "1 (0.5%)"   "181 (99.5%)" "99 (54.4%)"  "143 (78.6%)" "159 (87.4%)"
+[3,] "92 (24.5%)" "187 (49.7%)" "118 (31.4%)" "214 (56.9%)" "348 (92.6%)"
+EARLIER n=194: Spearman rho=0.687 (p=2e-28), bootstrap CI 0.596 to 0.766
+Late: SD on both items 181 of 182 ; distinct encouragement values: 1 
+       Using
+Trained No Yes
+    No  74  34
+    Yes 29  57
+EARLIER training-use: trained 57/86 (66.3%) vs not 34/108 (31.5%); chi2=21.90 p=2.87e-06
+                   Barrier         Rural          Urban chi2      p
+1         Lack of training 42/71 (59.2%) 73/123 (59.3%) 0.00 1.0000
+2    Cost of digital tools 44/71 (62.0%) 79/123 (64.2%) 0.03 0.8730
+3     Poor internet access 45/71 (63.4%) 61/123 (49.6%) 2.92 0.0876
+4 Lack of facility support 34/71 (47.9%) 59/123 (48.0%) 0.00 1.0000
+5    Data privacy concerns 12/71 (16.9%) 27/123 (22.0%) 0.43 0.5100
+6 Resistance from patients 10/71 (14.1%) 21/123 (17.1%) 0.12 0.7310
+EARLIER barrier counts: 115 123 106 93 39 31 
+   Item                                                   All        
+1  Aware of digital health tools                          224 (59.6%)
+2  Formal training                                        86 (22.9%) 
+3  Current use of a digital tool                          92 (24.5%) 
+4  Agree: uses digital tool data to tailor care           143 (38.0%)
+5  Agree: facility encourages use                         144 (38.3%)
+6  Agree: digital tools are important                     348 (92.6%)
+7  Barrier: Lack of training                              236 (62.8%)
+8  Barrier: Cost of digital tools                         224 (59.6%)
+9  Barrier: Poor internet access                          125 (33.2%)
+10 Barrier: Lack of facility support                      120 (31.9%)
+11 Barrier: Data privacy concerns                         39 (10.4%) 
+12 Barrier: Resistance from patients                      31 (8.2%)  
+13 Strategy: Regular training programs                    299 (79.5%)
+14 Strategy: Patient education programs                   218 (58.0%)
+15 Strategy: Development of user-friendly apps            146 (38.8%)
+16 Strategy: Increased funding for digital infrastructure 125 (33.2%)
+17 Strategy: Policies encouraging digital adoption        112 (29.8%)
+   Earlier     LastWeek   
+1  161 (83.0%) 63 (34.6%) 
+2  86 (44.3%)  0 (0.0%)   
+3  91 (46.9%)  1 (0.5%)   
+4  142 (73.2%) 1 (0.5%)   
+5  144 (74.2%) 0 (0.0%)   
+6  189 (97.4%) 159 (87.4%)
+7  115 (59.3%) 121 (66.5%)
+8  123 (63.4%) 101 (55.5%)
+9  106 (54.6%) 19 (10.4%) 
+10 93 (47.9%)  27 (14.8%) 
+11 39 (20.1%)  0 (0.0%)   
+12 31 (16.0%)  0 (0.0%)   
+13 161 (83.0%) 138 (75.8%)
+14 144 (74.2%) 74 (40.7%) 
+15 129 (66.5%) 17 (9.3%)  
+16 125 (64.4%) 0 (0.0%)   
+17 112 (57.7%) 0 (0.0%)   
+u mean (SD) all/earlier/last: 1.97 (1.09) / 2.87 (0.77) / 1.02 (0.22) 
+e mean (SD) all/earlier/last: 1.98 (1.11) / 2.91 (0.79) / 1.00 (0.00) 
+v mean (SD) all/earlier/last: 3.51 (0.81) / 3.40 (0.56) / 3.62 (1.00) 
+Phi earlier (uncorrected) = 0.35
+Personalizes care and also ticked None: 2 
+ALL n=376: Spearman rho=0.931, bootstrap CI 0.903 to 0.955
+ALL training-use: 57/86 (66.3%) vs 35/290 (12.1%); chi2=102.56 p=<2e-16; phi(uncorrected)=0.53
+ALL rural-urban Lack of training: rural 132/214 (61.7%), urban 104/162 (64.2%), chi2=0.15, p=0.6951
+ALL rural-urban Cost of digital tools: rural 130/214 (60.7%), urban 94/162 (58.0%), chi2=0.18, p=0.6696
+ALL rural-urban Poor internet access: rural 61/214 (28.5%), urban 64/162 (39.5%), chi2=4.54, p=0.0330
+ALL rural-urban Lack of facility support: rural 59/214 (27.6%), urban 61/162 (37.7%), chi2=3.86, p=0.0494
+ALL rural-urban Data privacy concerns: rural 12/214 (5.6%), urban 27/162 (16.7%), chi2=10.97, p=0.0009
+ALL rural-urban Resistance from patients: rural 10/214 (4.7%), urban 21/162 (13.0%), chi2=7.32, p=0.0068
+ALL: rural 214 (56.9%); doctors 118 (31.4%)
+
+== Section 4.6 details ==
+Median gap between consecutive submissions: last week 1.66 min; earlier 22.55 min
+last week=TRUE n=182: doctors 99, rural 143, aged over 40 128, aged 51+ 77, 16+ years experience 108, owning none of the listed tools 182
+last week=FALSE n=194: doctors 19, rural 71, aged over 40 18, aged 51+ 2, 16+ years experience 11, owning none of the listed tools 79

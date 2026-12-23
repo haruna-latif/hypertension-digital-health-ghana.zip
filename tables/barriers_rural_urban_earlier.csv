@@ -1,0 +1,7 @@
+"Barrier","Rural","Urban","chi2","p"
+"Lack of training","42/71 (59.2%)","73/123 (59.3%)",0,1
+"Cost of digital tools","44/71 (62.0%)","79/123 (64.2%)",0.03,0.873
+"Poor internet access","45/71 (63.4%)","61/123 (49.6%)",2.92,0.0876
+"Lack of facility support","34/71 (47.9%)","59/123 (48.0%)",0,1
+"Data privacy concerns","12/71 (16.9%)","27/123 (22.0%)",0.43,0.51
+"Resistance from patients","10/71 (14.1%)","21/123 (17.1%)",0.12,0.731
